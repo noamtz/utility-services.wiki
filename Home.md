@@ -1,6 +1,6 @@
 # Reusable Utility Services
 
-This wiki is the documentation and project-management home for the reusable utility services product.
+This wiki is the canonical documentation and project-management source of truth for the reusable utility services product. Product and architecture decisions are maintained here rather than duplicated in the application repository.
 
 ## Core documents
 
