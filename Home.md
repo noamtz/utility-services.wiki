@@ -6,6 +6,7 @@ This wiki is the canonical documentation and project-management source of truth 
 
 - [Product Requirements (Epic)](./Product-Requirements-Epic)
 - [Architecture](./Architecture)
+- [MVP Ticket Breakdown](./MVP-Ticket-Breakdown)
 
 ## Working model
 
