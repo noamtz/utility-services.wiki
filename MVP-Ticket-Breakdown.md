@@ -3,8 +3,10 @@
 **Status:** Ready for implementation planning  
 **Epic:** [Product Requirements (Epic)](./Product-Requirements-Epic)  
 **Architecture:** [Architecture](./Architecture)  
-**Execution Project:** [Utility Services MVP](https://github.com/users/noamtz/projects/2)  
-**Issues:** [Repository issue tracker](https://github.com/noamtz/utility-services/issues)  
+**Execution Project:** [Utility Services MVP](https://github.com/users/noamtz/projects/2)
+
+**Issues:** [Repository issue tracker](https://github.com/noamtz/utility-services/issues)
+
 **Last updated:** 2026-08-14
 
 ## Epic summary
