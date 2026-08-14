@@ -3,7 +3,9 @@
 **Status:** Ready for implementation planning  
 **Epic:** [Product Requirements (Epic)](./Product-Requirements-Epic)  
 **Architecture:** [Architecture](./Architecture)  
-**Last updated:** 2026-08-13
+**Execution Project:** [Utility Services MVP](https://github.com/users/noamtz/projects/2)  
+**Issues:** [Repository issue tracker](https://github.com/noamtz/utility-services/issues)  
+**Last updated:** 2026-08-14
 
 ## Epic summary
 
@@ -17,25 +19,26 @@ This is a greenfield build. The repository has no application scaffold, manifest
 - **Queued:** the ticket is well scoped but waits for one or more implemented dependencies.
 - **In progress:** implementation has started.
 - **Done:** acceptance criteria and ticket-level validation have passed.
+- GitHub Issues own actionable ticket content and readiness labels; the GitHub Project owns live status and execution wave. This wiki page owns the stable scope and dependency map.
 - Plan dependent tickets just in time, after their dependencies are implemented.
 - Do not deploy or modify AWS resources until the owner explicitly authorizes that external action.
 - Keep deferred architecture decisions and PRD non-goals out of these tickets.
 
 ## Ticket index
 
-| Ticket | Testable concern | Status | Depends on | Execution wave |
+| Ticket | Testable concern | Initial readiness | Depends on | Execution wave |
 |---|---|---|---|---:|
-| RUS-01 | Deployable application foundation | Ready | None | 1 |
-| RUS-02 | Invite-only owner and project control | Queued | RUS-01 | 2 |
-| RUS-03 | Project credential lifecycle and authentication | Queued | RUS-02 | 3A |
-| RUS-04 | Versioned pricing and usage ledger foundation | Queued | RUS-02 | 3A |
-| RUS-05 | Direct upload and file metadata lifecycle | Queued | RUS-03, RUS-04 | 4 |
-| RUS-06 | Private download and stable public access | Queued | RUS-05 | 5A |
-| RUS-07 | Trash, restore, purge, and force deletion | Queued | RUS-05 | 5A |
-| RUS-08 | Download metering, reconciliation, and pricing gate | Queued | RUS-04, RUS-05, RUS-06 | 6 |
-| RUS-09 | Complete dashboard and integration experience | Queued | RUS-03 through RUS-08 | 7A |
-| RUS-10 | Service protection and production observability | Queued | RUS-03, RUS-05, RUS-07, RUS-08 | 7A |
-| RUS-11 | End-to-end activation and release-readiness proof | Queued | RUS-09, RUS-10 | 8 |
+| [RUS-01](https://github.com/noamtz/utility-services/issues/1) | Deployable application foundation | Ready | None | 1 |
+| [RUS-02](https://github.com/noamtz/utility-services/issues/2) | Invite-only owner and project control | Queued | RUS-01 | 2 |
+| [RUS-03](https://github.com/noamtz/utility-services/issues/3) | Project credential lifecycle and authentication | Queued | RUS-02 | 3 |
+| [RUS-04](https://github.com/noamtz/utility-services/issues/4) | Versioned pricing and usage ledger foundation | Queued | RUS-02 | 3 |
+| [RUS-05](https://github.com/noamtz/utility-services/issues/5) | Direct upload and file metadata lifecycle | Queued | RUS-03, RUS-04 | 4 |
+| [RUS-06](https://github.com/noamtz/utility-services/issues/6) | Private download and stable public access | Queued | RUS-05 | 5 |
+| [RUS-07](https://github.com/noamtz/utility-services/issues/7) | Trash, restore, purge, and force deletion | Queued | RUS-05 | 5 |
+| [RUS-08](https://github.com/noamtz/utility-services/issues/8) | Download metering, reconciliation, and pricing gate | Queued | RUS-04, RUS-05, RUS-06 | 6 |
+| [RUS-09](https://github.com/noamtz/utility-services/issues/9) | Complete dashboard and integration experience | Queued | RUS-03 through RUS-08 | 7 |
+| [RUS-10](https://github.com/noamtz/utility-services/issues/10) | Service protection and production observability | Queued | RUS-03, RUS-05, RUS-07, RUS-08 | 7 |
+| [RUS-11](https://github.com/noamtz/utility-services/issues/11) | End-to-end activation and release-readiness proof | Queued | RUS-09, RUS-10 | 8 |
 
 ## Tickets
 

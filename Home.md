@@ -1,6 +1,6 @@
 # Reusable Utility Services
 
-This wiki is the canonical documentation and project-management source of truth for the reusable utility services product. Product and architecture decisions are maintained here rather than duplicated in the application repository.
+This wiki is the canonical documentation source of truth for the reusable utility services product. Product intent, architecture decisions, scope, and the delivery dependency map are maintained here rather than duplicated in the application repository. GitHub Issues own actionable ticket details, and the GitHub Project owns live execution status.
 
 ## Core documents
 
@@ -8,6 +8,11 @@ This wiki is the canonical documentation and project-management source of truth 
 - [Architecture](./Architecture)
 - [MVP Ticket Breakdown](./MVP-Ticket-Breakdown)
 
+## Delivery
+
+- [Utility Services MVP Project](https://github.com/users/noamtz/projects/2)
+- [Repository Issues](https://github.com/noamtz/utility-services/issues)
+
 ## Working model
 
-The product requirements page defines the product intent, MVP scope, success metrics, and open product questions. The architecture page records the approved technical approach, system boundaries, risks, and deferred decisions.
+The product requirements page defines the product intent, MVP scope, success metrics, and open product questions. The architecture page records the approved technical approach, system boundaries, risks, and deferred decisions. The ticket breakdown records dependencies and execution waves; use the linked Issues and Project for live delivery work.

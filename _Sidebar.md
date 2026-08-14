@@ -4,3 +4,8 @@
 - [Product Requirements (Epic)](./Product-Requirements-Epic)
 - [Architecture](./Architecture)
 - [MVP Ticket Breakdown](./MVP-Ticket-Breakdown)
+
+## Delivery
+
+- [MVP Project](https://github.com/users/noamtz/projects/2)
+- [Issues](https://github.com/noamtz/utility-services/issues)
