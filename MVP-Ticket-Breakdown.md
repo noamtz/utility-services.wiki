@@ -17,11 +17,12 @@ This is a greenfield build. The repository has no application scaffold, manifest
 
 ## Tracking rules
 
-- **Ready:** all dependencies are implemented; the ticket may enter `$piv-plan-implementation`.
-- **Queued:** the ticket is well scoped but waits for one or more implemented dependencies.
+- **Ready:** the issue is open and has no open native GitHub `blocked by` relationships; it may enter `$piv-plan-implementation`.
+- **Blocked:** one or more native GitHub `blocked by` relationships point to an open issue. This is derived state, not a label or Project status.
 - **In progress:** implementation has started.
 - **Done:** acceptance criteria and ticket-level validation have passed.
-- GitHub Issues own actionable ticket content and readiness labels; the GitHub Project owns live status and execution wave. This wiki page owns the stable scope and dependency map.
+- GitHub Issues own actionable ticket content and native dependency relationships. The GitHub Project owns live execution status and wave. This wiki page owns stable scope and the human-readable dependency map.
+- Do not create `ready` or `queued` labels or copy transient readiness into this page. Native issue relationships are the only readiness source.
 - Plan dependent tickets just in time, after their dependencies are implemented.
 - Do not deploy or modify AWS resources until the owner explicitly authorizes that external action.
 - Keep deferred architecture decisions and PRD non-goals out of these tickets.
@@ -370,7 +371,7 @@ flowchart TD
 7. **Wave 7 (parallel):** RUS-09 and RUS-10 after their dependencies are implemented.
 8. **Wave 8:** RUS-11 after RUS-09 and RUS-10 are implemented.
 
-Only RUS-01 should be implementation-planned now. Plan each later ticket just in time after its dependencies have landed so its plan uses real paths, contracts, and lessons rather than guesses.
+Plan each ticket just in time after its native GitHub blockers have closed so its plan uses real paths, contracts, and lessons rather than guesses.
 
 ## MVP coverage check
 
