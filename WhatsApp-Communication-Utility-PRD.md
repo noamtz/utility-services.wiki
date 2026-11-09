@@ -89,3 +89,5 @@ The office has not yet measured manual time or staffing effects. This PRD does n
 - [ ] **Group participant expectations:** What notice or consent is appropriate when an application's bot retains group conversation content and makes it available to automation?
 
 The [architecture companion](WhatsApp-Communication-Utility-Architecture) records the chosen approach and the provider and deployment questions that require a measured spike before implementation planning.
+
+The [ticket breakdown](WhatsApp-Communication-Utility-Ticket-Breakdown) links the actionable Issues and their stable dependency graph. GitHub Issues and the Project track live delivery state.

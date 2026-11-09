@@ -84,3 +84,5 @@ The media bridge has no standing container or NAT gateway in the recommended des
 - How future applications register and authenticate their event endpoint, beyond the first configured CPA consumer.
 
 No material new library is required at this architecture level. Detailed schemas, routes, IAM, capacity, and testing belong to the later implementation plan.
+
+The [ticket breakdown](WhatsApp-Communication-Utility-Ticket-Breakdown) links the implementation slices and their dependency graph.
