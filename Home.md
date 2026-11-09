@@ -5,6 +5,8 @@ This wiki is the canonical documentation source of truth for the reusable utilit
 ## Core documents
 
 - [Product Requirements (Epic)](./Product-Requirements-Epic)
+- [WhatsApp Communication Utility PRD](./WhatsApp-Communication-Utility-PRD)
+- [WhatsApp Communication Utility Architecture](./WhatsApp-Communication-Utility-Architecture)
 - [Architecture](./Architecture)
 - [MVP Ticket Breakdown](./MVP-Ticket-Breakdown)
 
